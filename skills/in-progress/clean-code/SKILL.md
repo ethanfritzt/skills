@@ -1,0 +1,1 @@
+Find and consolidate duplicate code, remove dead or unused code. Remove unused imports or included packages/dependancies. Consolidate documentation into a human readable form, leaving primary evidence untouched. Report the diff and the changes back to the user. 

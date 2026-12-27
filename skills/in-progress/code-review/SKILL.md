@@ -1,0 +1,3 @@
+Review uncommitted changes. Summarize the uncommitted changes, if there are tests do they pass, does lint pass, does ci/cd pass? Does the code accomplish the summarized changes, or is there a logic bug? In places where errors arise are we handling errors properly? Do the changes match the architecture and style of the codebase? Do function and variable names provide clear intent, code should be self documenting. 
+…
+Itemize each finding with a short description, impact, and suggested fix. Provide code snippets where makes sense. 

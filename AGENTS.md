@@ -1,0 +1,3 @@
+- Each skill lives in `skills/<category>/<name>/SKILL.md`. Names are unique across categories.
+- New skills start in `skills/in-progress/`.
+- Run `scripts/link-skills.sh` after adding, moving, renaming or removing a skill.

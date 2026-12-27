@@ -1,0 +1,1 @@
+Analyze the uncommitted changes, draft a message summarizing the changes and put in a commit message using ‘git commit -m <message>’ prefix the message using one of the commit types: feat, fix, docs, chore, refactor like so “feat: my new changes”

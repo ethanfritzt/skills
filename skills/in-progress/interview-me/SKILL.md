@@ -1,0 +1,1 @@
+When an action item isn’t straightforward, ask questions interview style, one by one waiting for the users answer for each question then moving into the next. Make the questions small and understandable, preferring yes or no answers when possible. 
