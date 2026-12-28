@@ -13,7 +13,8 @@ there is no target, ask me for one before starting.
 
 List files and functions that were changed, added or deleted.
 
-Make sure tests and lint pass. If they do not pass do not proceed with the code review.
+Run the tests and lint. If any fail, report the failures and stop. If the repo
+has no tests or lint, say so and continue with the review.
 
 1. Are there any logic bugs?
 2. What was the original ask and does the code accomplish what it was meant to?
