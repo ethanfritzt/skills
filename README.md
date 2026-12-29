@@ -1,6 +1,13 @@
-# ai-skills
+# skills
 
-My personal AI skills.
+My personal AI skills, shaped around my workflow.
+
+I had copies of these skills for different agents and machines, and I wanted
+them in one repo. I liked how Matt Pocock structured his skills, so this repo
+uses a similar layout.
+
+I went through my T3/pi sessions to find the patterns in my development
+workflows. Then I refined the prompts and workflows so I can prompt less.
 
 ## Setup
 
@@ -16,6 +23,8 @@ Still being refined.
 - **clean-code:** list dead, unused and duplicate code for removal
 - **code-review:** review a branch, PR, commit, uncommitted changes or codebase
 - **interview-me:** clarify a task by asking one small question at a time
+- **show-diagram:** draw a diagram of a system, a change's impact on it, or a feature's lifecycle
+- **show-diff:** show proposed code changes as a diff without applying them
 - **to-pr:** open a pull request with the gh CLI
 - **wait-what:** re-explain a confusing reply in five steps
 
@@ -46,3 +55,7 @@ Still being refined.
 - [The (written) unwritten guide to pull requests](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests), Atlassian
 - [How to Write a Git Commit Message](https://cbea.ms/git-commit/), Chris Beams
 - [`gh pr create` manual](https://cli.github.com/manual/gh_pr_create)
+
+## License
+
+[0BSD](LICENSE)
